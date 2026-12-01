@@ -1,0 +1,170 @@
+{
+  "network": "robinhood",
+  "chainId": 4663,
+  "explorer": "https://robinhoodchain.blockscout.com",
+  "deployer": "0xecca0cDC85fbc288A2e1fA1350f38a057b1751DF",
+  "deployedAt": "2026-11-15T13:13:06.857Z",
+  "deployBlock": 114983850,
+  "verify": "0x67FEB0dAdeF1152908d0Dfba2B5f35B61B5CF85D",
+  "processor": "0x9f86b8D04eccF3430b902782001525e47e03FDb9",
+  "processorMode": "drand_evmnet_bls_bn254",
+  "fosNft": "0x55299E1b659a1e4C88BE1CA5cD1Deab3373fbc0a",
+  "nft": "0x55299E1b659a1e4C88BE1CA5cD1Deab3373fbc0a",
+  "referral": "0x89cf6a0a846EDE12837E71710c087Ab5747587Ff",
+  "mintAdminWallet": "",
+  "referralAdminWallet": "",
+  "developerWallet": "",
+  "referralContract": "ReferralV2",
+  "verifyContract": "VerifyRegistry",
+  "freePositionReserveWei": "3310000000000",
+  "gasUsedTotal": "10917292",
+  "costEth": "0.000218596912876",
+  "config": {
+    "collections": [
+      {
+        "type": 3,
+        "name": "Buddy",
+        "priceEth": "0.0000002",
+        "adminBps": 500,
+        "points": 2
+      },
+      {
+        "type": 13,
+        "name": "Samurai",
+        "priceEth": "0.0000005",
+        "adminBps": 300,
+        "points": 4
+      },
+      {
+        "type": 25,
+        "name": "Noble",
+        "priceEth": "0.000001",
+        "adminBps": 200,
+        "points": 6
+      }
+    ],
+    "capacity": 20,
+    "winners": {
+      "first": 1,
+      "second": 6,
+      "third": 10
+    },
+    "splitPct": {
+      "first": 50,
+      "second": 30,
+      "third": 20
+    },
+    "boostCount": 5,
+    "freePositions": [
+      5,
+      10
+    ],
+    "wallets": {
+      "mintAdmin": "",
+      "referralAdmin": "",
+      "developer": ""
+    },
+    "referralTiers": {
+      "2": {
+        "priceEth": "0.0000002",
+        "referrerBps": 5000
+      },
+      "5": {
+        "priceEth": "0.0000005",
+        "referrerBps": 6000
+      },
+      "10": {
+        "priceEth": "0.000001",
+        "referrerBps": 8200
+      }
+    },
+    "autoPrice": {
+      "mode": "live",
+      "usd": {
+        "3": 0.000365237,
+        "13": 0.000913094,
+        "25": 0.00182619
+      },
+      "referralUsd": {
+        "2": 0.000365237,
+        "5": 0.000913094,
+        "10": 0.00182619
+      },
+      "checkSeconds": 30,
+      "repricePct": 0.5,
+      "templateMinSeconds": 600,
+      "referralMovePct": 5,
+      "maxSourceSpreadPct": 2,
+      "maxStepPct": 30
+    },
+    "drand": {
+      "publicKey": "07e1d1d335df83fa98462005690372c643340060d205306a9aa8106b6bd0b3820557ec32c2ad488e4d4f6008f89a346f18492092ccc0d594610de2732c8b808f0095685ae3a85ba243747b1b2f426049010f6b73a0cf1d389351d5aaaa1047f6297d3a4f9749b33eb2d904c9d9ebf17224150ddd7abd7567a9bec6c74480ee0b",
+      "genesisTime": 1727521075,
+      "period": 3,
+      "delayRounds": 20,
+      "api": "https://api.drand.sh/v2/beacons/evmnet"
+    },
+    "refundDelaySeconds": 604800
+  },
+  "transactions": [
+    {
+      "label": "VerifyRegistry",
+      "hash": "0xf183604229445c0fcf6e8a26146af4b76696ba5ddeeb9ad18a14db3c218be3e1",
+      "gasUsed": "653176",
+      "address": "0x67FEB0dAdeF1152908d0Dfba2B5f35B61B5CF85D"
+    },
+    {
+      "label": "ProcessorV2",
+      "hash": "0x73b60c03a42912fdc8e6b27dc8cee2afc7fb7281d3a615ef7ed5886ff78180b0",
+      "gasUsed": "5420147",
+      "address": "0x9f86b8D04eccF3430b902782001525e47e03FDb9"
+    },
+    {
+      "label": "FOSNFTV2",
+      "hash": "0x02a4fd6a117b4741f8ecbc64c886710e818a2f988e516b198be35768678de583",
+      "gasUsed": "2374173",
+      "address": "0x55299E1b659a1e4C88BE1CA5cD1Deab3373fbc0a"
+    },
+    {
+      "label": "ReferralV2",
+      "hash": "0xd8e1d90319b3dd77b5aa863782caf2ccd96bc9d85608e6a4e9d99e2299bc9773",
+      "gasUsed": "2138962",
+      "address": "0x89cf6a0a846EDE12837E71710c087Ab5747587Ff"
+    },
+    {
+      "label": "FOSNFTV2.setLotteryContract",
+      "hash": "0x04dfca493b6022f9f8e7fa53c0844c5af2292db4b12bfc6ca43a53282f700366",
+      "gasUsed": "46125"
+    },
+    {
+      "label": "ProcessorV2.setNftContract",
+      "hash": "0xe8d24ffb5e3334544171392cbe11e1d7703430f01d1bcb4683ef53c1f75bb54e",
+      "gasUsed": "46443"
+    },
+    {
+      "label": "FOSNFTV2.setVerifyContract",
+      "hash": "0xc834362418af73a9020d2a0655ae04942ce7c37144afa21d82c1e6999377bdce",
+      "gasUsed": "46567"
+    },
+    {
+      "label": "Verify.setApprovedMinter(FOSNFTV2)",
+      "hash": "0xb1b9aafec197ef42c97403008ce7a702e2ff64ee29aa038fe719cabd70b72d3e",
+      "gasUsed": "47716"
+    },
+    {
+      "label": "Referral.setVerifyContract",
+      "hash": "0xc4dcd8711b3dc43a7b61cdf64f44a660f64e1109ad115bae58bb070d25d2d4b2",
+      "gasUsed": "46753"
+    },
+    {
+      "label": "Verify.setApprovedMinter(Referral)",
+      "hash": "0xae4950330cace2077def8623c26824f10a6432430b06639dc97786de3dae6ed8",
+      "gasUsed": "47716"
+    },
+    {
+      "label": "ReferralV2.closeMigration",
+      "hash": "0x0b79eb51eb946b050225798bb41e36233a3df89862631deb7a8f73e4b17f8542",
+      "gasUsed": "49514"
+    }
+  ]
+}

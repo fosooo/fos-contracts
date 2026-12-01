@@ -1,0 +1,13 @@
+node_modules/
+artifacts/
+cache/
+coverage/
+coverage.json
+typechain/
+typechain-types/
+.env
+.env.*
+!.env.example
+deployments/hardhat.json
+deployments/localhost.json
+deploy-v3-*.json

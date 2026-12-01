@@ -1,0 +1,291 @@
+{
+  "version": "v3",
+  "label": "FINAL (ETH 1653.49 USD)",
+  "network": "robinhood",
+  "chainId": 4663,
+  "explorer": "https://robinhoodchain.blockscout.com",
+  "deployer": "0xecca0cDC85fbc288A2e1fA1350f38a057b1751DF",
+  "deployedAt": "2026-11-29T17:41:49.797Z",
+  "deployBlock": 125913617,
+  "verify": "0x67FEB0dAdeF1152908d0Dfba2B5f35B61B5CF85D",
+  "prize": "0x2e833e8Ed8ad6773F89530E1e9fd6CfA3c886887",
+  "processor": "0x56a8Cb2C78Fc82941314728Aeb83C84D2f7096aA",
+  "processorMode": "drand_evmnet_bls_bn254",
+  "fosNft": "0xA5f8d39fF1a94C28F63cbeDdb4dfE7c9601DDcCA",
+  "nft": "0xA5f8d39fF1a94C28F63cbeDdb4dfE7c9601DDcCA",
+  "referral": "0xC67a34db1118345a82534A9CFF9e0E7939b001b8",
+  "mintAdminWallet": "",
+  "referralAdminWallet": "",
+  "developerWallet": "",
+  "keeperWallet": "0xecca0cDC85fbc288A2e1fA1350f38a057b1751DF",
+  "referralContract": "ReferralV3",
+  "verifyContract": "VerifyRegistry",
+  "gasUsedTotal": "15758706",
+  "costEth": "0.000315495452446",
+  "config": {
+    "collections": [
+      {
+        "type": 3,
+        "name": "Buddy",
+        "priceEth": "0.001814344205286999",
+        "adminBps": 500,
+        "points": 2
+      },
+      {
+        "type": 13,
+        "name": "Samurai",
+        "priceEth": "0.007862158222910329",
+        "adminBps": 300,
+        "points": 4
+      },
+      {
+        "type": 25,
+        "name": "Noble",
+        "priceEth": "0.015119535044058325",
+        "adminBps": 200,
+        "points": 6
+      }
+    ],
+    "capacity": 500,
+    "winners": {
+      "first": 1,
+      "second": 6,
+      "third": 10
+    },
+    "splitPct": {
+      "first": 50,
+      "second": 30,
+      "third": 20
+    },
+    "boostCount": 100,
+    "freePositions": [
+      10,
+      100,
+      200,
+      300,
+      400
+    ],
+    "wallets": {
+      "mintAdmin": "",
+      "referralAdmin": "",
+      "developer": "",
+      "keeper": "0xecca0cDC85fbc288A2e1fA1350f38a057b1751DF"
+    },
+    "referralTiers": {
+      "2": {
+        "priceEth": "0.001209562803524666",
+        "referrerBps": 5000
+      },
+      "5": {
+        "priceEth": "0.003023907008811665",
+        "referrerBps": 6000
+      },
+      "10": {
+        "priceEth": "0.00604781401762333",
+        "referrerBps": 8200
+      }
+    },
+    "drand": {
+      "publicKey": "07e1d1d335df83fa98462005690372c643340060d205306a9aa8106b6bd0b3820557ec32c2ad488e4d4f6008f89a346f18492092ccc0d594610de2732c8b808f0095685ae3a85ba243747b1b2f426049010f6b73a0cf1d389351d5aaaa1047f6297d3a4f9749b33eb2d904c9d9ebf17224150ddd7abd7567a9bec6c74480ee0b",
+      "genesisTime": 1727521075,
+      "period": 3,
+      "delayRounds": 100,
+      "api": "https://api.drand.sh/v2/beacons/evmnet"
+    },
+    "refundDelaySeconds": 604800
+  },
+  "v3config": {
+    "label": "FINAL (ETH 1653.49 USD)",
+    "ethUsd": 1653.49,
+    "collections": [
+      {
+        "type": 3,
+        "name": "Buddy",
+        "points": 2,
+        "shareEth": "0.001723626995022649",
+        "cutEth": "0.00009071721026435"
+      },
+      {
+        "type": 13,
+        "name": "Samurai",
+        "points": 4,
+        "shareEth": "0.007626293476223019",
+        "cutEth": "0.00023586474668731"
+      },
+      {
+        "type": 25,
+        "name": "Noble",
+        "points": 6,
+        "shareEth": "0.014817144343177158",
+        "cutEth": "0.000302390700881167"
+      }
+    ],
+    "priceFloorPct": 25,
+    "priceCeilingPct": 400,
+    "capacity": 500,
+    "winners": {
+      "first": 1,
+      "second": 6,
+      "third": 10
+    },
+    "splitPct": {
+      "first": 50,
+      "second": 30,
+      "third": 20
+    },
+    "boostCount": 100,
+    "freePositions": [
+      10,
+      100,
+      200,
+      300,
+      400
+    ],
+    "plansEth": [
+      "0.001209562803524666",
+      "0.003023907008811665",
+      "0.00604781401762333"
+    ],
+    "guard": {
+      "maxStepBps": 1000,
+      "interval": 86400,
+      "campaignBandBps": 2000
+    },
+    "drand": {
+      "publicKey": "07e1d1d335df83fa98462005690372c643340060d205306a9aa8106b6bd0b3820557ec32c2ad488e4d4f6008f89a346f18492092ccc0d594610de2732c8b808f0095685ae3a85ba243747b1b2f426049010f6b73a0cf1d389351d5aaaa1047f6297d3a4f9749b33eb2d904c9d9ebf17224150ddd7abd7567a9bec6c74480ee0b",
+      "genesisTime": 1727521075,
+      "period": 3,
+      "delayRounds": 100,
+      "api": "https://api.drand.sh/v2/beacons/evmnet"
+    },
+    "refundDelaySeconds": 604800,
+    "prize": {
+      "userTarget": 5000,
+      "durationSeconds": 2592000,
+      "seedReclaimSeconds": 15552000,
+      "minScoreFirst": 10,
+      "milestonesUsd": [
+        1000,
+        2000,
+        5000,
+        10000,
+        20000,
+        50000,
+        100000,
+        200000,
+        500000,
+        1000000,
+        2000000
+      ],
+      "milestonesEth": [
+        "0.604781401762332971",
+        "1.209562803524665942",
+        "3.023907008811665076",
+        "6.047814017623330152",
+        "12.095628035246660303",
+        "30.239070088116651647",
+        "60.478140176233303293",
+        "120.956280352466606587",
+        "302.39070088116648094",
+        "604.78140176233296188",
+        "1209.56280352466592376"
+      ],
+      "seedUsd": 1000,
+      "seedEth": "0.604781401762332971"
+    },
+    "nftReserveEth": "0.151195350440583243",
+    "wallets": {
+      "mintAdmin": "",
+      "referralAdmin": "",
+      "developer": "",
+      "keeper": "0xecca0cDC85fbc288A2e1fA1350f38a057b1751DF"
+    },
+    "verifyRegistry": "0x67FEB0dAdeF1152908d0Dfba2B5f35B61B5CF85D"
+  },
+  "transactions": [
+    {
+      "label": "FOSPrize",
+      "hash": "0xf697cacc2f7c3a3e0b47a3f4262f25b277217797305d5df6e9faffb1b8c7f27d",
+      "gasUsed": "2566526",
+      "address": "0x2e833e8Ed8ad6773F89530E1e9fd6CfA3c886887"
+    },
+    {
+      "label": "ProcessorV3",
+      "hash": "0x090344489d82ba0f77fabb009bf90f134a6c8010622e32e8e1b2272ed842524c",
+      "gasUsed": "6252405",
+      "address": "0x56a8Cb2C78Fc82941314728Aeb83C84D2f7096aA"
+    },
+    {
+      "label": "FOSNFTV3",
+      "hash": "0x2dc218efa0ed4c95524a6a0940def292b1cf55effc7b910b05f3f2e89ffc21a4",
+      "gasUsed": "3520984",
+      "address": "0xA5f8d39fF1a94C28F63cbeDdb4dfE7c9601DDcCA"
+    },
+    {
+      "label": "ReferralV3",
+      "hash": "0xe453ed520e0c97dd73b67045b09e6d2c683b039274d26236bc8b1d1bf16c32b8",
+      "gasUsed": "2820741",
+      "address": "0xC67a34db1118345a82534A9CFF9e0E7939b001b8"
+    },
+    {
+      "label": "FOSNFTV3.setLotteryContract",
+      "hash": "0xd5a9830058331c00299081f689fcb6a78d0b64a72a3e73763a0edec14437baa5",
+      "gasUsed": "46165"
+    },
+    {
+      "label": "ProcessorV3.setNftContract",
+      "hash": "0x446eb9b2478db5c6955c953f3d5f770af1314a79211322ae07b36a3284479893",
+      "gasUsed": "46553"
+    },
+    {
+      "label": "FOSPrize.setSources",
+      "hash": "0x61b3428cde9645909d47ed2d34ddd068b839e03a3bd10d239725394964680a33",
+      "gasUsed": "77004"
+    },
+    {
+      "label": "FOSNFTV3.setVerifyContract",
+      "hash": "0xfae98f9e5abbde80bd472c8d0a0a48c305083ab720e5d8cc463cd39f628a645c",
+      "gasUsed": "46815"
+    },
+    {
+      "label": "ReferralV3.setVerifyContract",
+      "hash": "0x6dd26e89537e23355f2473ca28acb3762bdbe6d4ce95e3405665636442b2af45",
+      "gasUsed": "46907"
+    },
+    {
+      "label": "Verify.setApprovedMinter(FOSNFTV3)",
+      "hash": "0x31c2988883f8e564ab28dd48fc805a58d91eeec16c0617e15877e7b3d0f973d6",
+      "gasUsed": "47716"
+    },
+    {
+      "label": "Verify.setApprovedMinter(ReferralV3)",
+      "hash": "0x6bda912801d8313f850ee173698e2cdd86584ed1ed98c6d0ce2ab02aff825c13",
+      "gasUsed": "47716"
+    },
+    {
+      "label": "Verify.setApprovedMinter(FOSPrize)",
+      "hash": "0x6275edff02401a1187d5fb8693183e0ea4ce32d59d4d89f8ecd0a28a9e765503",
+      "gasUsed": "47716"
+    },
+    {
+      "label": "ProcessorV3.setPricer(keeper)",
+      "hash": "0x9e202270a1d3184b10ce262604ccae59158c60192b983802e9b69a0b242a3d0d",
+      "gasUsed": "47198"
+    },
+    {
+      "label": "FOSNFTV3.setPricer(keeper)",
+      "hash": "0x8307393dfc09b3f2f390504c1c554cbccc330834e26040ad85252c0e06285bca",
+      "gasUsed": "47341"
+    },
+    {
+      "label": "ReferralV3.setPricer(keeper)",
+      "hash": "0x2a5ce366724c4c0c297dd34e3f168c114571284601ee498582bd35c11989ebd6",
+      "gasUsed": "47251"
+    },
+    {
+      "label": "ReferralV3.closeMigration",
+      "hash": "0x23e8894144f5d300aaaa1b73f6bbd753010d9c677bfd2fe0e7417db8904b949e",
+      "gasUsed": "49668"
+    }
+  ]
+}
